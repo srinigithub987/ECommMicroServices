@@ -10,7 +10,7 @@ namespace eComm.Users.Api.Infrastructure
             
         }
         public DbSet<User> Users { get; set; }
-        public DbSet<User> UserDetails { get; set; }
+        public DbSet<UserDetails> UserDetails { get; set; }
         public DbSet<Address> Address { get; set; }
         public DbSet<AccountDetails> AccountDetails { get; set; }
 

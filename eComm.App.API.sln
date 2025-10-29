@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eComm.ShoppingCart.Api", "e
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eComm.OrderPay.Api", "eComm.OrderPay.Api\eComm.OrderPay.Api.csproj", "{3CB6003C-3D68-4FC1-9D16-9D6C949D063C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EComm.APIGateway.API", "EComm.APIGateway.API\EComm.APIGateway.API.csproj", "{4580ABA5-F5D3-4CF5-8710-6EF3E250B00B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{3CB6003C-3D68-4FC1-9D16-9D6C949D063C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3CB6003C-3D68-4FC1-9D16-9D6C949D063C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3CB6003C-3D68-4FC1-9D16-9D6C949D063C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4580ABA5-F5D3-4CF5-8710-6EF3E250B00B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4580ABA5-F5D3-4CF5-8710-6EF3E250B00B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4580ABA5-F5D3-4CF5-8710-6EF3E250B00B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4580ABA5-F5D3-4CF5-8710-6EF3E250B00B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
